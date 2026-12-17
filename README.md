@@ -1,103 +1,53 @@
-# Hi, I'm Sri Hari Babu Chilumuri 👋
+# Sri Hari Babu Chilumuri
 
-Fresher Software Engineer (Java) building backend systems with real security awareness — not just tutorial projects.
+**Java Full Stack Developer | MERN Stack | REST APIs**
 
-📍 Gudivada, Andhra Pradesh, India | Open to relocation  
-📧 srihari.chilumuri@gmail.com | 📱 9985529909  
-🔗 [LinkedIn](https://linkedin.com/in/hari-chilumuri-16297b2b5)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chilumuri-sriharibabu/)
 
----
+I build web applications with a focus on practical functionality, clean code, and secure API integration. Currently working on a CRM application using MongoDB, Express.js, React, and Node.js, while expanding my Java backend skills with Spring Boot.
 
-## About Me
+## Professional focus
 
-- 🎓 B.Tech CSE, JNTUK (2026) — currently applying for full-time SDE / Java Developer roles
-- 🛡️ Built a Threat Intelligence Sharing Platform that integrates multiple external threat-detection APIs
-- 📊 Built an interactive data dashboard analyzing 1,000 students' exam performance using D3.js
-- 💼 3 internships across Cybersecurity, Java, and IoT — hands-on with real tools, not just coursework
-- 📚 Currently leveling up: Spring Boot, React
-- ⚡ Fun fact: I fixed an exposed API key vulnerability in my own project before a recruiter could find it
+- **Current work:** CRM application development with the MERN stack.
+- **Backend foundation:** Core Java, object-oriented programming, Django, REST APIs, and SQL.
+- **Currently learning:** Spring Boot and Java-based application architecture.
+- **Education:** B.Tech in Computer Science and Engineering, JNTUK (2026).
 
----
+## Technical skills
 
-## Tech Stack
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Java, JavaScript, Python, SQL |
+| Frontend | React, HTML, CSS, Bootstrap |
+| Backend | Node.js, Express.js, Django, REST APIs |
+| Databases | MongoDB, MySQL |
+| Tools | Git, GitHub, IntelliJ IDEA, Eclipse, Linux |
+| In progress | Spring Boot |
 
-| Category | Technologies |
-|----------|--------------|
-| **Languages** | Java (OOP), Python, SQL, JavaScript |
-| **Backend & Web** | Django, REST APIs, Spring Boot (learning) |
-| **Database** | MySQL, PyMySQL |
-| **Data Visualization** | D3.js, DC.js, Crossfilter.js, Matplotlib, NumPy |
-| **Dev Tools** | Git, Eclipse, IntelliJ, Linux |
-| **Cloud** | Cloud Computing fundamentals (NPTEL Elite), AWS IoT Core |
-| **Current Focus** | Spring Boot, React |
+## Selected projects
 
----
+### [Threat Intelligence Sharing Platform](https://github.com/hari007203/Threat_Intelligence)
+**Django · Python · MySQL · REST APIs**
 
-## Projects
+An academic web application for checking domain safety using threat intelligence APIs and local allowlists and blocklists. Includes role-based access, threat logging, and an administrative visualization dashboard.
 
-### 1. Threat Intelligence Sharing Platform
-> **Stack:** Django • MySQL • REST APIs • Python • Matplotlib • NumPy • Maltiverse API
+### [E-commerce Website](https://github.com/hari007203/E-commerce)
+**HTML · CSS · JavaScript**
 
-**What it does:**  
-A secure web application that allows employees to check if a domain is safe. It integrates with the **Maltiverse threat intelligence API**, maintains local blocklists/safelists, and logs every check into a MySQL database. Admins can view all threat logs and visualize employee activities with dynamic bar charts.
+Responsive storefront with product listings, product details, a shopping cart, and login and registration interfaces.
 
-**Key Features:**
-- Multi-layer threat detection (local blocklist + global API)
-- Session-based authentication with role separation (Admin/Employee)
-- Password hashing (PBKDF2) – migrated from plaintext
-- SQL injection prevention using parameterized queries
-- Real-time threat logging and structured data storage
-- Admin dashboard with Matplotlib-generated visualizations
+### [Student Performance Dashboard](https://github.com/hari007203/student-dash) — fork
+**D3.js · DC.js · Crossfilter.js · JavaScript**
 
-**GitHub Repo:** [https://github.com/hari007203/threat-intel-platform](https://github.com/hari007203/threat-intel-platform) *(update with your actual repo link)*
+A fork of the [original dashboard](https://github.com/Spagettileg/student-dash) for exploring interactive data visualization and student performance analysis.
 
----
+## Experience & learning
 
-### 2. Student-Dash – Interactive Student Performance Dashboard
-> **Stack:** D3.js • DC.js • Crossfilter.js • JavaScript • HTML/CSS • Bootstrap
+- **Java Programming Internship** — BIST Technologies | Core Java, OOP, JDBC, Swing/AWT.
+- **Cybersecurity Internship** — ExcelR | Three months of cybersecurity training and vulnerability analysis.
+- **IoT Virtual Internship** — CHIP Electronics Training Institute | Embedded systems and AWS IoT Core.
+- **Cloud Computing (Elite)** — NPTEL, IIT Kharagpur.
 
-**What it does:**  
-An interactive single-page data dashboard analyzing **1,000 students' exam performance** in Math, Reading, and Writing. Users can filter data by student ID, gender, ethnicity, parental education, lunch funding, and exam preparation – with all charts updating dynamically.
+## Let's connect
 
-**Key Features:**
-- 7+ interactive charts (scatter plots, bar charts, pie charts, composite line charts)
-- Crossfilter-powered dynamic filtering – all charts update in real-time
-- Regression analysis to identify correlations between subjects
-- Student dropdown selector – view individual performance
-- Reset button to return all charts to default view
-- Collapsible sections for better screen management
-- Fully responsive design (Bootstrap grid)
-
-**Live Demo:** [https://spagettileg.github.io/student-dash/](https://spagettileg.github.io/student-dash/)  
-**GitHub Repo:** [https://github.com/Spagettileg/student-dash](https://github.com/Spagettileg/student-dash) *(update if you have a fork)*
-
----
-
-## Certifications
-
-| Certification | Issuer | Date |
-|---------------|--------|------|
-| Cloud Computing (Elite) | NPTEL, IIT Kharagpur | Apr 2026 |
-| Introduction to IoT | CHIP Electronics Training Institute | Apr 2026 |
-| Java Programming | BIST Technologies | Jun 2025 |
-| Intro to Generative AI Studio | Simplilearn (Google Cloud content) | Dec 2025 |
-
----
-
-## Experience
-
-- **IoT Virtual Internship** — CHIP Electronics Training Institute (Dec 2025 – Apr 2026) — embedded systems, AWS IoT Core, Smart Home Environmental Monitor
-- **Java Programming Internship** — BIST Technologies (Apr – Jun 2025) — Core/Advanced Java, OOP, JDBC, Swing/AWT
-- **Cybersecurity Internship** — Excel R Technologies (2023) — vulnerability analysis, incident response
-
----
-
-## Find Me Online
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/hari-chilumuri-16297b2b5)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:harichilumuri007@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/hari007203)
-
----
-
-⭐ *"I don't just call APIs – I handle their inconsistent responses, log them properly, and make them work reliably at scale."*
+I'm interested in Java full stack development, secure backend systems, and building useful applications. Connect with me on [LinkedIn](https://www.linkedin.com/in/chilumuri-sriharibabu/).
