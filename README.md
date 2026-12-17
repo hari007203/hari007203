@@ -26,7 +26,7 @@ I build web applications with a focus on practical functionality, clean code, an
 
 ## Selected projects
 
-### [Threat Intelligence Sharing Platform](https://github.com/hari007203/Threat_Intelligence)
+### Threat Intelligence Sharing Platform
 **Django · Python · MySQL · REST APIs**
 
 An academic web application for checking domain safety using threat intelligence APIs and local allowlists and blocklists. Includes role-based access, threat logging, and an administrative visualization dashboard.
