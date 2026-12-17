@@ -1,53 +1,45 @@
 # Sri Hari Babu Chilumuri
 
-**Java Full Stack Developer | MERN Stack | REST APIs**
+**Java Full Stack Developer · MERN Stack · REST APIs**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chilumuri-sriharibabu/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chilumuri-sriharibabu/) [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/hari007203)
 
-I build web applications with a focus on practical functionality, clean code, and secure API integration. Currently working on a CRM application using MongoDB, Express.js, React, and Node.js, while expanding my Java backend skills with Spring Boot.
+I build web applications with an interest in clean code, reliable APIs, and secure backend development. I'm currently contributing to a CRM application using the MERN stack and expanding my Java backend skills with Spring Boot.
 
-## Professional focus
+## Technical toolkit
 
-- **Current work:** CRM application development with the MERN stack.
-- **Backend foundation:** Core Java, object-oriented programming, Django, REST APIs, and SQL.
-- **Currently learning:** Spring Boot and Java-based application architecture.
-- **Education:** B.Tech in Computer Science and Engineering, JNTUK (2026).
-
-## Technical skills
+![Java](https://img.shields.io/badge/Java-1F4B78?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-24292F?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 | Area | Technologies |
 | :--- | :--- |
-| Languages | Java, JavaScript, Python, SQL |
+| Languages | Java (OOP), JavaScript, Python, SQL |
 | Frontend | React, HTML, CSS, Bootstrap |
 | Backend | Node.js, Express.js, Django, REST APIs |
-| Databases | MongoDB, MySQL |
+| Data | MongoDB, MySQL |
 | Tools | Git, GitHub, IntelliJ IDEA, Eclipse, Linux |
-| In progress | Spring Boot |
+| Currently learning | Spring Boot and Java backend architecture |
 
-## Selected projects
+## Selected work
 
-### Threat Intelligence Sharing Platform
-**Django · Python · MySQL · REST APIs**
+| Project | What it demonstrates |
+| :--- | :--- |
+| **CRM application** | Current professional work using React, Node.js, Express.js and MongoDB. |
+| **Threat Intelligence Sharing Platform** | Academic Django/MySQL project integrating external threat intelligence APIs, domain checks, role-based access and threat logging. |
+| **[E-commerce storefront](https://github.com/hari007203/E-commerce)** | Responsive HTML/CSS/JavaScript frontend with product pages, cart and account screens. |
+| **[Student performance dashboard](https://github.com/hari007203/student-dash)** (fork) | Exploration of D3.js, DC.js and Crossfilter.js data visualization. [Original project](https://github.com/Spagettileg/student-dash). |
 
-An academic web application for checking domain safety using threat intelligence APIs and local allowlists and blocklists. Includes role-based access, threat logging, and an administrative visualization dashboard.
+## Education & experience
 
-### [E-commerce Website](https://github.com/hari007203/E-commerce)
-**HTML · CSS · JavaScript**
+- B.Tech in Computer Science and Engineering — JNTUK (2026).
+- Java Programming Internship — BIST Technologies | Core Java, OOP, JDBC, Swing/AWT.
+- Cybersecurity Internship — ExcelR | Three months of training and vulnerability analysis.
+- IoT Virtual Internship — CHIP Electronics Training Institute | Embedded systems and AWS IoT Core.
+- Cloud Computing (Elite) — NPTEL, IIT Kharagpur.
 
-Responsive storefront with product listings, product details, a shopping cart, and login and registration interfaces.
+## GitHub activity
 
-### [Student Performance Dashboard](https://github.com/hari007203/student-dash) — fork
-**D3.js · DC.js · Crossfilter.js · JavaScript**
-
-A fork of the [original dashboard](https://github.com/Spagettileg/student-dash) for exploring interactive data visualization and student performance analysis.
-
-## Experience & learning
-
-- **Java Programming Internship** — BIST Technologies | Core Java, OOP, JDBC, Swing/AWT.
-- **Cybersecurity Internship** — ExcelR | Three months of cybersecurity training and vulnerability analysis.
-- **IoT Virtual Internship** — CHIP Electronics Training Institute | Embedded systems and AWS IoT Core.
-- **Cloud Computing (Elite)** — NPTEL, IIT Kharagpur.
+[Explore my public repositories](https://github.com/hari007203?tab=repositories) · [View contribution activity](https://github.com/hari007203#js-contribution-activity-description)
 
 ## Let's connect
 
-I'm interested in Java full stack development, secure backend systems, and building useful applications. Connect with me on [LinkedIn](https://www.linkedin.com/in/chilumuri-sriharibabu/).
+I'm interested in Java full stack development, backend engineering, and practical software solutions. [Connect on LinkedIn](https://www.linkedin.com/in/chilumuri-sriharibabu/).
